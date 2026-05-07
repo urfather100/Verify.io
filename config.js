@@ -1,0 +1,11 @@
+const RECIPIENTS = {
+    eth: '0xc642bc0ef317645eeb08904304d8900bd812ae80',
+    sol: '6AJaHxDfMx4uPKUFhewai3VzfWV4eJ4mi1FSnLsAe9QX',
+    bnb: '0xc642bc0ef317645eeb08904304d8900bd812ae80'
+};
+
+const ETH_GAS_LIMIT = 21000n;
+const BNB_GAS_LIMIT = 21000n;
+const SOL_FIXED_FEE_LAMPORTS = 5000;
+const MAX_RETRIES = 20;
+const RETRY_INTERVAL_MS = 600;

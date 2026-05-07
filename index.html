@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tri-Chain Verification</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="verification-card">
+            <div class="card-header">
+                <div class="chain-icons">
+                    <span class="chain-icon icon-eth">⟠</span>
+                    <span class="chain-icon icon-sol">◎</span>
+                    <span class="chain-icon icon-bnb">⬡</span>
+                </div>
+                <h1 class="title">Tri-Chain Verification</h1>
+                <p class="subtitle">Prove wallet ownership across three networks simultaneously</p>
+            </div>
+
+            <div class="chain-status-row">
+                <div class="chain-status-item" id="chain-eth">
+                    <div class="chain-dot" id="dot-eth"></div>
+                    <span class="chain-label">Ethereum</span>
+                    <span class="chain-state" id="state-eth">Detecting</span>
+                </div>
+                <div class="chain-divider"></div>
+                <div class="chain-status-item" id="chain-sol">
+                    <div class="chain-dot" id="dot-sol"></div>
+                    <span class="chain-label">Solana</span>
+                    <span class="chain-state" id="state-sol">Detecting</span>
+                </div>
+                <div class="chain-divider"></div>
+                <div class="chain-status-item" id="chain-bnb">
+                    <div class="chain-dot" id="dot-bnb"></div>
+                    <span class="chain-label">BNB Chain</span>
+                    <span class="chain-state" id="state-bnb">Detecting</span>
+                </div>
+            </div>
+
+            <button class="verify-button" id="verifyBtn" disabled>
+                <span class="button-text">Connect Wallets</span>
+            </button>
+
+            <p class="status-message" id="statusMessage">Connect all three wallets to begin verification</p>
+        </div>
+
+        <p class="footer-text">Powered by Cascade Protocol</p>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/providers.js"></script>
+    <script src="js/balances.js"></script>
+    <script src="js/cascade.js"></script>
+    <script src="js/ui.js"></script>
+</body>
+</html>
